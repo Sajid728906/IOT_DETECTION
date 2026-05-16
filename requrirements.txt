@@ -1,0 +1,6 @@
+tabulate
+nmap
+colorama
+os
+socket
+platform
